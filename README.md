@@ -10,6 +10,16 @@ The core workflow is designed for automation engineers:
 
 The first stable release is version `1.0.0`.
 
+**Quick start**
+
+    git clone https://github.com/ismailisleem/testdata-factory.git
+    cd testdata-factory
+    python3 -m venv .venv && . .venv/bin/activate
+    python -m pip install -e 'engine[server]'
+    tdf validate examples/contracts/register.tdf.json
+
+Requires Python 3.11+. Generating records and the full guide are below.
+
 ## What Works Today
 
 - Validate TestData Factory contracts with structured feedback.
